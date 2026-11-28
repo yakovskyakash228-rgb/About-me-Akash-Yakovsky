@@ -16,6 +16,8 @@ https://x.com/AkashYakovfl
 https://www.facebook.com/yakovskyakash228 
 https://www.instagram.com/yakovskyakash228
 
+https://m.me/yakovskyakash228
+
 https://maps.app.goo.gl/5V6BCn1k87P6y6hr6 my temporary residence 
 
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
