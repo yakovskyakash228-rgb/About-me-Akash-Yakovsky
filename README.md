@@ -24,7 +24,7 @@ https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence
 
 https://www.apollohospitals.com/hospitals/apollo-hospitals-financial-district my and my future family hospital 
 
-https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my administration and governance transition custom built environment palace hotel 
+https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my administration and governance transition custom built environment palace hotel with my administration and governance transition phase module 
 
 sh https://x.com/udaykotak my administration and governance chief financier 
 
@@ -33,3 +33,5 @@ my national / state / territorial identity in all countries and territories in t
 my convoy movement path for picking me up from the endpoint of the following link https://maps.app.goo.gl/G1aRuHndfACYhNdT9?g_st=ac
 
 my convoy movement path from my current temporary location to my administration and governance transition phase module https://maps.app.goo.gl/RLRWi2ckVFzj2mCR8?g_st=ac
+
+jammers and pathway and built environment and natural environment etc interchange for 33 and 35 above established seamlessly flawlessly effortlessly automatically 
