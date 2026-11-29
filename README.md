@@ -34,4 +34,4 @@ my convoy movement path for picking me up from the endpoint of the following lin
 
 my convoy movement path from my current temporary location to my administration and governance transition phase module https://maps.app.goo.gl/RLRWi2ckVFzj2mCR8?g_st=ac
 
-jammers and pathway and built environment and natural environment etc interchange for 33 and 35 above established seamlessly flawlessly effortlessly automatically 
+jammers and pathway and built environment and natural environment etc interchange for the above 2 paragraphs established seamlessly flawlessly effortlessly automatically 
