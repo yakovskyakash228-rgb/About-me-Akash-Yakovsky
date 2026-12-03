@@ -41,3 +41,5 @@ https://maps.app.goo.gl/44Rcmkj91fYjFJoe6?g_st=ac 1000 hectares of natural envir
 pathway from the following link https://maps.app.goo.gl/DRPPhWCmqpDZ3ixh8?g_st=ac to the above paragraph established 
 
 my mobility at the other end in the above paragraph moves in to the first end in the above paragraph to pick me up and move along the pathway in the above paragraph 
+
+expenses costs operational expenses etc in this file paid from the following link https://www.lgt.com/global-en
