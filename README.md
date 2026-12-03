@@ -39,3 +39,5 @@ above paragraph activated and energized and set into motion
 https://maps.app.goo.gl/44Rcmkj91fYjFJoe6?g_st=ac 1000 hectares of natural environment with built environment with facilities amenities etc in the previous link as my local residency 500 hectares in Medchal part of the previous link and 500 hectares in malkajgiri part of the previous link 
 
 pathway from the following link https://maps.app.goo.gl/DRPPhWCmqpDZ3ixh8?g_st=ac to the above paragraph established 
+
+my mobility at the other end in the above paragraph moves in to the first end in the above paragraph to pick me up and move along the pathway in the above paragraph 
