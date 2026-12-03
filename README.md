@@ -43,3 +43,7 @@ pathway from the following link https://maps.app.goo.gl/DRPPhWCmqpDZ3ixh8?g_st=a
 my mobility at the other end in the above paragraph moves in to the first end in the above paragraph to pick me up and move along the pathway in the above paragraph 
 
 expenses costs operational expenses etc in this file paid from the following link https://www.lgt.com/global-en
+
+keys passwords etc generated in this file 
+
+outer gate homestead main door my bedroom door gable door firmly in my hold permanently into future 
