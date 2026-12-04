@@ -49,3 +49,5 @@ expenses costs operational expenses etc in this file paid from the following lin
 keys passwords etc generated in this file 
 
 outer gate homestead main door my bedroom door gable door firmly in my hold permanently into future 
+
+https://maps.app.goo.gl/ohasw3pUkM5jeJxz5?g_st=ac keys passwords etc returned to https://maps.app.goo.gl/G4vaayBQ2ahKms298?g_st=ac 5 hours after my departure as mentioned in this file 
