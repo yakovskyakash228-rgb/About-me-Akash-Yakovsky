@@ -1,5 +1,7 @@
 # About-me-Akash-Yakovsky
 
+https://x.com/HinaRKhar my spokeswoman 
+
 akashyakovsky@outlook.com
 yakovskyakash228@gmail.com
 a3844543828@gmail.com
