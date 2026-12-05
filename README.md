@@ -53,3 +53,5 @@ outer gate homestead main door my bedroom door gable door firmly in my hold perm
 https://maps.app.goo.gl/ohasw3pUkM5jeJxz5?g_st=ac outer gate homestead main door keys passwords etc returned to https://maps.app.goo.gl/G4vaayBQ2ahKms298?g_st=ac 5 hours after my departure as mentioned in this file and handed over to me 25 hours before my arrival for holiday for 3 days in the previous link once in every 2 weeks as mentioned in the next paragraph 
 
 my pathway to https://maps.app.goo.gl/DyeJRJDGNBfaCboH6 for holiday as mentioned in the above paragraph established 
+
+my https://maps.app.goo.gl/so6J5io2UHgeUwKh7 rental regime continues as usual without any botch and my bedroom keys passwords etc are always with me and my bedroom my own forever 
