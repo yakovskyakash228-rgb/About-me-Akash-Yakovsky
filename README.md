@@ -29,6 +29,8 @@ https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence
 
 https://www.apollohospitals.com/hospitals/apollo-hospitals-financial-district my and my future family hospital 
 
+https://www.rangerover.com/en-in/range-rover/sv.html purchased for my transit to and from the above paragraph 
+
 https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my administration and governance transition custom built environment palace hotel with my administration and governance transition phase module 
 
 above paragraph thoroughly fortified repaired renovated automatically every 24 hours and solely for my use 
