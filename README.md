@@ -64,3 +64,5 @@ my pathway to https://maps.app.goo.gl/DyeJRJDGNBfaCboH6 for holiday as mentioned
 my https://maps.app.goo.gl/so6J5io2UHgeUwKh7 rental regime continues as usual without any botch and my bedroom keys passwords etc are always with me and my bedroom my own forever 
 
 https://maps.app.goo.gl/e1DncsLg1SpNtprd7?g_st=ac https://maps.app.goo.gl/LcbHoaxw1H1KHhoh7?g_st=ac pathways in the previous links established seamlessly flawlessly effortlessly efficiently 
+
+my convoy movement in this file established by me and operationalized 
