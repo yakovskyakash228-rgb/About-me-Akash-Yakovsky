@@ -66,3 +66,5 @@ my https://maps.app.goo.gl/so6J5io2UHgeUwKh7 rental regime continues as usual wi
 https://maps.app.goo.gl/e1DncsLg1SpNtprd7?g_st=ac https://maps.app.goo.gl/LcbHoaxw1H1KHhoh7?g_st=ac pathways in the previous links established seamlessly flawlessly effortlessly efficiently 
 
 my convoy movement in this file established by me and operationalized 
+
+https://x.com/udaykotak my administration and governance honorable sponsor in chief. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future forey financial policy adviser in chief 
