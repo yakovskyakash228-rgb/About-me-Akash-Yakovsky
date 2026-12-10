@@ -68,3 +68,5 @@ https://maps.app.goo.gl/e1DncsLg1SpNtprd7?g_st=ac https://maps.app.goo.gl/LcbHoa
 my convoy movement in this file established by me and operationalized 
 
 sh https://x.com/udaykotak my administration and governance honorable sponsor in chief. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future forey financial policy adviser in chief 
+
+Sirius locking system placed by me in this file accessible only to me and no one else 
