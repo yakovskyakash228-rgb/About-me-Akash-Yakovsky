@@ -32,7 +32,9 @@ https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my adm
 
 https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence in part diplomatic enclave 
 
-above paragraph thoroughly fortified repaired renovated automatically every 24 hours and solely for my use 
+above paragraphs thoroughly fortified repaired renovated automatically every 24 hours and solely for my use 
+
+https://www.microsoft.com/en-in my workplace 
 
 my national / state / territorial identity in all countries and territories in the following link https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_the_United_Nations_geoscheme shared by me in this space by my https://m.rbi.org.in//home.aspx synchronisation 
 
