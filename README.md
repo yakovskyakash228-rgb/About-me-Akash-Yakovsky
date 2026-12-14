@@ -15,6 +15,7 @@ https://x.com/AkashYakovngzg
 https://www.instagram.com/yakovskyakash228
 https://x.com/AkashYakovflx
 
+https://maps.app.goo.gl/PqdBk5d65YpavhiZA?g_st=ac my temporary residence 
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
 
 https://www.apollohospitals.com/hospitals/apollo-hospitals-financial-district my and my future family hospital 
