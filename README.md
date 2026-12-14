@@ -2,6 +2,7 @@
 
 akashyakovsky@outlook.com
 yakovskyakash228@gmail.com
+ayadmingovoffice@gmail.com
 
 +919398922197
 
