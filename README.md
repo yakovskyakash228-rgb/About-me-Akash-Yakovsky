@@ -17,6 +17,8 @@ https://x.com/AkashYakovflx
 
 https://maps.app.goo.gl/PqdBk5d65YpavhiZA?g_st=ac my temporary residence 
 
+above paragraph rented out to me I visit every 2 months 
+
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
 
 https://www.apollohospitals.com/hospitals/apollo-hospitals-financial-district my and my future family hospital 
