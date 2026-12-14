@@ -2,7 +2,6 @@
 
 akashyakovsky@outlook.com
 yakovskyakash228@gmail.com
-yakovskyakash486@gmail.com
 a63538356@gmail.com
 
 +919398922197
