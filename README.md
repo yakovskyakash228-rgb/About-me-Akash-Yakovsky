@@ -15,7 +15,6 @@ https://wa.me/919398922197
 https://wa.me/918978034212
 
 https://x.com/AkashYakovfl
-https://www.facebook.com/yakovskyakash228 
 https://www.instagram.com/yakovskyakash228
 
 https://m.me/yakovskyakash228
