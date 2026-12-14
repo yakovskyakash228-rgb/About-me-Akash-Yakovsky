@@ -10,6 +10,7 @@ yakovskyakash228@gmail.com
 https://wa.me/919398922197
 https://wa.me/918978034212
 
+https://x.com/AkashYakovngzg
 https://www.instagram.com/yakovskyakash228
 
 https://maps.app.goo.gl/5V6BCn1k87P6y6hr6 my temporary residence 
