@@ -15,6 +15,7 @@ https://wa.me/918978034212
 
 https://x.com/AkashYakovngzg
 https://www.instagram.com/yakovskyakash228
+https://www.instagram.com/ayadmingovoffice
 https://x.com/AkashYakovflx
 
 https://maps.app.goo.gl/PqdBk5d65YpavhiZA?g_st=ac my temporary residence 
