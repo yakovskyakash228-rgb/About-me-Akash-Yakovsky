@@ -29,7 +29,7 @@ https://www.rangerover.com/en-in/range-rover/sv.html purchased for my transit to
 
 https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my administration and governance transition custom built environment palace hotel with my administration and governance transition phase module 
 
-https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence in part diplomatic enclave 
+https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence diplomatic enclave 
 
 https://www.microsoft.com/en-in my workplace 
 
