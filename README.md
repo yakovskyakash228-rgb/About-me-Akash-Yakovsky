@@ -42,7 +42,9 @@ expenses costs operational expenses etc in this file paid from the following lin
 
 keys passwords etc generated in this file  
 
-sh https://x.com/udaykotak my administration and governance honorable sponsor in chief. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future foray financial policy adviser in chief 
+sh https://x.com/udaykotak my administration and governance honorable sponsor in chief 1. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future foray financial policy adviser in chief 1
+
+https://www.ril.com/about/chairman-managing-director sh https://www.jioinstitute.edu.in/about/shri-mukesh-ambani my administration and governance honorable sponsor in chief 2. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future foray financial policy adviser in chief 2
 
 my convoy may kindly begin moving in this file 
 
