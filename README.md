@@ -34,6 +34,8 @@ https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ m
 
 https://www.microsoft.com/en-in my workplace 
 
+https://maps.app.goo.gl/9BrVWj6MAjv1ueps6?g_st=ac my dining restaurant 
+
 my national / state / territorial identity in all countries and territories in the following link https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_the_United_Nations_geoscheme shared by me in this space by my https://m.rbi.org.in//home.aspx synchronisation 
 
 https://maps.app.goo.gl/44Rcmkj91fYjFJoe6?g_st=ac 1000 hectares of natural environment with built environment with facilities amenities etc in the previous link as my local residency 500 hectares in Medchal part of the previous link and 500 hectares in malkajgiri part of the previous link 
