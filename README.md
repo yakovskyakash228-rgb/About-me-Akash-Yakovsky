@@ -20,6 +20,8 @@ https://x.com/AkashYakovflx
 
 https://maps.app.goo.gl/PqdBk5d65YpavhiZA?g_st=ac my temporary residence 
 
+https://www.aberdeenplc.com/en-gb my predecessor's outgoing administrative apparatus or administration outsourcing arm to make people work to earn payment targets to be submitted to me (in respect of their having had abused of his royal kindness in several ways than one) (in the wake of the then lost signature now found and deactivated) which stands done and credited to me vide https://www.lgt.com/global-en/about-lgt/lgt-news/lgt-completes-acquisition-of-discretionary-fund-management-business-of-abrdn-in-the-united-kingdom-169266 and run by me or my nomination 
+
 above paragraph rented out to me I visit every 2 months 
 
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
