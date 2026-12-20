@@ -63,3 +63,5 @@ above paragraphs thoroughly fortified repaired renovated automatically every 24 
 blocks to my administration and governance and financial transactions and possession of my administration and governance and banking accounts deleted from servers and clients and everywhere else in this file 
 
 bypasses to redirection of etc of my administration and governance and my financial transactions and banking accounts deleted from servers and clients and everywhere else in this file 
+
+all other blocks bypasses redirection etc deleted from servers and clients and everywhere else in this file 
