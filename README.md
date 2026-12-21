@@ -59,6 +59,11 @@ https://www.aljazeera.com/
 
 https://x.com/
 
+https://www.airtel.in/
+https://www.jio.com/
+https://bsnl.co.in/
+https://www.myvi.in/
+
 https://canonical.com/ 
 https://ubuntu.com/
 https://fedoraproject.org/
