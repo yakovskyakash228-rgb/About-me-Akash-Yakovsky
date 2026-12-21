@@ -52,6 +52,9 @@ https://group.bnpparibas/en/
 
 https://www.admin.ch/en
 
+https://www.timesofisrael.com/
+https://www.aljazeera.com/
+
 my national / state / territorial identity in all countries and territories in the following link https://en.wikipedia.org/wiki/List_of_countries_and_territories_by_the_United_Nations_geoscheme shared by me in this space by my https://m.rbi.org.in//home.aspx synchronisation
 
 my residences farms mobility offices reservation etc in all countries and territories under my administration and governance 
