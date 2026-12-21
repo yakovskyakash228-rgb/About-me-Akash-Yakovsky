@@ -22,7 +22,9 @@ https://www.aberdeenplc.com/en-gb my predecessor's outgoing administrative appar
 
 https://maps.app.goo.gl/PqdBk5d65YpavhiZA?g_st=ac my bedroom in the previous link my temporary residence 
 
-above paragraph rented out to me I visit every 2 months 
+above paragraph rented out to me I visit every 2 months after I move over to the rest of this file 
+
+i pay second paragraph above counted upwards 500 trillion euros as my one time corpus contribution 
 
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
 
