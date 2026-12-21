@@ -55,6 +55,8 @@ https://www.admin.ch/en
 https://www.timesofisrael.com/
 https://www.aljazeera.com/
 
+https://x.com/
+
 https://canonical.com/ 
 https://ubuntu.com/
 https://fedoraproject.org/
@@ -94,7 +96,7 @@ blocks to my administration and governance and financial transactions and posses
 
 bypasses to redirection of etc of my administration and governance and my financial transactions and banking accounts deleted from servers and clients and everywhere else in this file 
 
-all other blocks bypasses redirection etc deleted from servers and clients and everywhere else in this file 
+blocks bypasses redirection capture etc deleted from servers and clients and everywhere else in this file 
 
 my devices mobile phone numbers information etc in the hands of others if so yet untraced not yet returned to me dropped lost etc by me passing off as I and my administration and governance deleted from servers and clients and everywhere else in this file 
 
