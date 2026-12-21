@@ -36,6 +36,8 @@ https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ m
 
 https://www.microsoft.com/en-in my workplace 
 
+https://abc.xyz/ my inherited business enterprise 
+
 https://kpmg.com/in/en.html
 
 https://maps.app.goo.gl/9BrVWj6MAjv1ueps6?g_st=ac my dining restaurant 
