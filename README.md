@@ -50,6 +50,8 @@ https://www.wikimedia.org/
 
 https://group.bnpparibas/en/
 
+my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation 
+
 https://www.admin.ch/en
 
 https://www.timesofisrael.com/
