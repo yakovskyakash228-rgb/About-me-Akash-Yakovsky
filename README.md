@@ -44,6 +44,8 @@ my national / state / territorial identity in all countries and territories in t
 
 my residences farms mobility offices reservation etc in all countries and territories under my administration and governance 
 
+my devices mobile phone numbers information etc 
+
 https://maps.app.goo.gl/44Rcmkj91fYjFJoe6?g_st=ac 1000 hectares of natural environment with built environment with facilities amenities etc in the previous link as my local residency 500 hectares in Medchal part of the previous link and 500 hectares in malkajgiri part of the previous link 
 
 expenses costs operational expenses etc in this file paid from the following link https://www.lgt.com/global-en
