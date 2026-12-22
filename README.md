@@ -77,7 +77,7 @@ https://x.com/
 
 https://www.meta.com/en-gb/ https://www.infosys.com/ https://www.adani.com/
 
-https://sbi.bank.in/ https://www.unionbankofindia.bank.in/en/home https://www.kotak.bank.in/en/home.html https://www.jiopayments.bank.in/ https://www.hdfc.bank.in/ https://www.idfcfirst.bank.in/ https://www.citigroup.com/global/ https://www.indusind.bank.in/ https://www.icici.bank.in/
+https://sbi.bank.in/ https://www.unionbankofindia.bank.in/en/home https://www.kotak.bank.in/en/home.html https://www.jiopayments.bank.in/ https://www.hdfc.bank.in/ https://www.idfcfirst.bank.in/ https://www.citigroup.com/global/ https://www.indusind.bank.in/ https://www.icici.bank.in/ https://ippbonline.bank.in/web/ippb https://www.axis.bank.in/ https://www.dcb.bank.in/ https://www.airtelpayments.bank.in/ https://www.fino.bank.in/ https://bankofbaroda.bank.in/ https://www.canarabank.bank.in/ https://www.au.bank.in/ https://www.idbi.bank.in/ 
 
 https://www.airtel.in/
 https://www.jio.com/
