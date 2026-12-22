@@ -12,6 +12,8 @@ a3844543828@gmail.com
 
 https://wa.me/919398922197
 https://wa.me/918978034212
+https://t.me/yakovskyakash228jio
+https://t.me/yakovskyakash228airtel
 
 https://x.com/AkashYakovngzg
 https://www.instagram.com/yakovskyakash228
