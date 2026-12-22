@@ -98,6 +98,8 @@ https://www.samsung.com/in/
 https://iball.co.in/
 https://www.nokia.com/
 
+https://kakatiya.ac.in/ https://efluniversity.ac.in/ https://www.nitk.ac.in/ https://www.stgabrielkazipet.com/ https://www.lbcollege.ac.in/ https://www.pet.cam.ac.uk/ https://www.lmh.ox.ac.uk/ https://www.ox.ac.uk/ https://www.cam.ac.uk/ 
+
 https://openai.com/
 https://canonical.com/ 
 https://ubuntu.com/
