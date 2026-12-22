@@ -149,3 +149,5 @@ above paragraph returned to me in 5 seconds
 formerly datasets transit path in this file deleted from servers and clients and everywhere else 
 
 fake documentation deleted from servers and clients and everywhere else in this file 
+
+my compromise in this file credited to my administration and governance transition phase module at https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli
