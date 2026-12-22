@@ -61,6 +61,7 @@ https://apnews.com/
 https://www.sakshi.com/
 
 https://x.com/
+https://www.meta.com/en-gb/
 
 https://www.airtel.in/
 https://www.jio.com/
