@@ -81,6 +81,11 @@ https://bsnl.co.in/
 https://www.myvi.in/
 https://www.att.com/ https://www.global.ntt/
 
+https://www.motorola.in/
+https://www.samsung.com/in/
+https://iball.co.in/
+https://www.nokia.com/
+
 https://canonical.com/ 
 https://ubuntu.com/
 https://fedoraproject.org/
