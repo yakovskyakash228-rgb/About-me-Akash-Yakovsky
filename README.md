@@ -59,6 +59,7 @@ https://global.toyota/en/ https://www.audi.com/en
 my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation 
 
 https://www.admin.ch/en
+https://www.ca.gov/ https://wa.gov/
 
 https://www.salarpuriagroup.com/ https://www.krahejacorp.com/
 
