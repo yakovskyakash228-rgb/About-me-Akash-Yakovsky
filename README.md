@@ -92,6 +92,7 @@ https://www.samsung.com/in/
 https://iball.co.in/
 https://www.nokia.com/
 
+https://openai.com/
 https://canonical.com/ 
 https://ubuntu.com/
 https://fedoraproject.org/
