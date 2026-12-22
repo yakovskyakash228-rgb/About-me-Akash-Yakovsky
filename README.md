@@ -56,6 +56,9 @@ https://www.admin.ch/en
 
 https://www.timesofisrael.com/
 https://www.aljazeera.com/
+https://www.reuters.com/
+https://apnews.com/
+https://www.sakshi.com/
 
 https://x.com/
 
