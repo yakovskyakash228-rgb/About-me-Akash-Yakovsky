@@ -28,6 +28,8 @@ i pay second paragraph above counted upwards 500 trillion euros as my one time c
 
 https://goo.gl/maps/vWmyG5wuy8FWCB429?g_st=ac my residence 
 
+https://www.jerusalem.muni.il/en/ https://www.tel-aviv.gov.il/en/Pages/HomePage.aspx
+
 https://www.apollohospitals.com/hospitals/apollo-hospitals-financial-district my and my future family hospital 
 
 https://www.rangerover.com/en-in/range-rover/sv.html purchased for my transit to and from the above paragraph ... this paragraph may kindly become operational 
