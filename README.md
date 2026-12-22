@@ -67,6 +67,8 @@ https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ ht
 
 https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://aai.aero.in/
 
+https://online.kfc.co.in/
+
 https://www.timesofisrael.com/
 https://www.aljazeera.com/
 https://www.reuters.com/
