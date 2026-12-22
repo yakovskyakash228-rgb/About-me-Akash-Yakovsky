@@ -63,7 +63,7 @@ https://global.toyota/en/ https://www.audi.com/en
 my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation 
 
 https://www.admin.ch/en
-https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ https://igod.gov.in/ http://government.ru/en/ https://www.usa.gov/ https://www.directory.gov.au/portfolios
+https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ https://igod.gov.in/ http://government.ru/en/ https://www.kmu.gov.ua/en https://primeminister.kz/ https://www.usa.gov/ https://www.directory.gov.au/portfolios
 
 https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://aai.aero.in/
 
