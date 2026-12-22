@@ -50,6 +50,12 @@ https://www.wikimedia.org/
 
 https://group.bnpparibas/en/
 
+https://www.tata.com/ https://www.tatatrusts.org/
+
+https://www.adityabirla.com/ 
+
+https://global.toyota/en/ https://www.audi.com/en 
+
 my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation 
 
 https://www.admin.ch/en
@@ -70,6 +76,7 @@ https://www.airtel.in/
 https://www.jio.com/
 https://bsnl.co.in/
 https://www.myvi.in/
+https://www.att.com/ https://www.global.ntt/
 
 https://canonical.com/ 
 https://ubuntu.com/
