@@ -151,3 +151,5 @@ formerly datasets transit path in this file deleted from servers and clients and
 fake documentation deleted from servers and clients and everywhere else in this file 
 
 my compromise in this file credited to my administration and governance transition phase module at https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli
+
+my administration and governance transition phase module at https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli is now the sole decision made by me online and offline on my timeline for permanence execution arm in all countries and territories under my administration and governance 
