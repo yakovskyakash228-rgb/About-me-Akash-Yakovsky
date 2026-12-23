@@ -161,3 +161,5 @@ my online and offline datasets disputation executed with back date permanently i
 interconnectivity in this file established by me seamlessly flawlessly effortlessly efficiently with built environment natural environment mobility path junction etc jammers opening ahead of me and closing behind me with the keys passwords etc to the Sirius locking system in this file firmly in my hold opening when necessary and closing when necessary automatically as per the Sirius system 
 
 above paragraph activated energized by me 
+
+editing re writing autocorrecting my online and offline datasets on my timeline by anyone else deleted from servers and clients and everywhere else doers of this paragraph to the same end as this paragraph datasets in this paragraph deleted from servers and clients and everywhere else with back date permanently forever into future 
