@@ -79,6 +79,8 @@ https://www.reuters.com/
 https://apnews.com/
 https://www.sakshi.com/
 
+my https://www.esa.int/ and likewise https://en.wikipedia.org/wiki/List_of_government_space_agencies and https://en.wikipedia.org/wiki/List_of_private_spaceflight_companies synchronisation 
+
 https://x.com/
 
 https://www.meta.com/en-gb/ https://www.infosys.com/ https://www.adani.com/
