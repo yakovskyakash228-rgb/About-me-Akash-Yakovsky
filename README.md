@@ -103,7 +103,7 @@ https://www.samsung.com/in/
 https://iball.co.in/
 https://www.nokia.com/
 
-https://www.panasonic.com/ https://www.eurekaforbes.com/ https://www.urbancompany.com/ https://www.sony.com/ https://www.dell.com/ https://www.hp.com/ https://www.benq.com/
+https://www.panasonic.com/ https://www.eurekaforbes.com/ https://www.urbancompany.com/ https://www.sony.com/ https://www.dell.com/ https://www.hp.com/ https://www.benq.com/ https://www.hathway.com/ https://www.tikona.in/ https://youbroadband.in/ https://en.wikipedia.org/wiki/List_of_telecommunications_companies 
 
 https://kakatiya.ac.in/ https://efluniversity.ac.in/ https://www.nitk.ac.in/ https://www.stgabrielkazipet.com/ https://www.lbcollege.ac.in/ https://www.pet.cam.ac.uk/ https://www.lmh.ox.ac.uk/ https://www.ox.ac.uk/ https://www.cam.ac.uk/ 
 
