@@ -166,3 +166,5 @@ interconnectivity in this file established by me seamlessly flawlessly effortles
 above paragraph activated energized by me 
 
 editing re writing autocorrecting my online and offline datasets on my timeline by anyone else deleted from servers and clients and everywhere else doers of this paragraph to the same end as this paragraph datasets in this paragraph deleted from servers and clients and everywhere else with back date permanently forever into future 
+
+non compliance with me and my administration and governance deleted from servers and clients and everywhere else in this file people and institutions in this paragraph to the same end as this paragraph 
