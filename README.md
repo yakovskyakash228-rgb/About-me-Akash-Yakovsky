@@ -44,6 +44,8 @@ https://www.hyatt.com/ is now same as https://www.hyatt.com/hyatt-hotels/en-US/h
 
 https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence diplomatic enclave 
 
+above paragraph may kindly check me in now
+
 https://www.microsoft.com/en-in my workplace 
 
 https://abc.xyz/ my inherited business enterprise 
@@ -71,7 +73,7 @@ my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation
 https://www.admin.ch/en
 https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ https://igod.gov.in/ http://government.ru/en/ https://www.kmu.gov.ua/en https://primeminister.kz/ https://www.usa.gov/ https://www.directory.gov.au/portfolios
 
-https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://aai.aero.in/
+https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://www.accenture.com/ https://www.amazon.in/ https://aai.aero.in/
 
 https://online.kfc.co.in/
 
