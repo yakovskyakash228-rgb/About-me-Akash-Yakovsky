@@ -40,6 +40,8 @@ https://www.rangerover.com/en-in/range-rover/sv.html purchased for my transit to
 
 https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my administration and governance transition custom built environment palace hotel with my administration and governance transition phase module 
 
+https://www.hyatt.com/ is now same as https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli the previous link in this paragraph a localised extension (in several places of itself) of my administration and governance transition phase module in the latter link in this paragraph 
+
 https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence diplomatic enclave 
 
 https://www.microsoft.com/en-in my workplace 
