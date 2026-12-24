@@ -174,3 +174,9 @@ above paragraph activated energized by me
 editing re writing autocorrecting my online and offline datasets on my timeline by anyone else deleted from servers and clients and everywhere else doers of this paragraph to the same end as this paragraph datasets in this paragraph deleted from servers and clients and everywhere else with back date permanently forever into future 
 
 non compliance with me and my administration and governance deleted from servers and clients and everywhere else in this file people and institutions in this paragraph to the same end as this paragraph 
+
+I've now accepted to be inaugurated as the future monarch 
+
+above paragraph may kindly be scheduled for 31 December 2026 17:47:25 hours at https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/
+
+ceremony in the above paragraph to be attended by my sexual relationships and our girl children and their raising families and the chairman of the link in the above paragraph and his excellency uncle jayesh ranjan and the 3 cousins sh shankar mohol sh Siddharth Shah and sh ... their third cousin of prison wardenship mr Rama Rao my friend uncle anurag sharma the priest and saviour uncle Anthony albanese of Australia sh Pratap c Reddy of Apollo hospitals the central to solar system clinical institution uncle andy Burnham of the United Kingdom uncle Nigel farage of the United Kingdom uncle Emmanuel macron of France uncle Javier milei of Argentina uncle Lula of Brazil honorable prime minister of Canada cabinet secretary of the government of Indian Union honorable finance minister of India sh Uday Kotak of kotak mahindra bank and sh Mukesh Ambani of Reliance industries my sponsors and their families 
