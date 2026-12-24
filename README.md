@@ -113,10 +113,12 @@ https://www.panasonic.com/ https://www.eurekaforbes.com/ https://www.urbancompan
 
 https://kakatiya.ac.in/ https://efluniversity.ac.in/ https://www.nitk.ac.in/ https://www.stgabrielkazipet.com/ https://www.lbcollege.ac.in/ https://www.pet.cam.ac.uk/ https://www.lmh.ox.ac.uk/ https://www.ox.ac.uk/ https://www.cam.ac.uk/ 
 
+https://www.jamesedition.com/ https://www.sothebysrealty.com/
+
 https://openai.com/
 https://canonical.com/ 
 https://ubuntu.com/
-https://fedoraproject.org/
+https://fedoraproject.org/ https://www.redhat.com/
 https://www.debian.org/
 https://www.gnome.org/
 https://kde.org/
