@@ -19,6 +19,8 @@ https://x.com/AkashYakovngzg
 https://www.instagram.com/yakovskyakash228
 https://www.instagram.com/ayadmingovoffice
 https://x.com/AkashYakovflx
+https://threads.com/@yakovskyakash228
+https://threads.com/@ayadmingovoffice
 
 https://www.aberdeenplc.com/en-gb my predecessor's outgoing administrative apparatus or administration outsourcing arm to make people work to earn payment targets to be submitted to me (in respect of their having had abused of his royal kindness in several ways than one) (in the wake of the then lost signature now found and deactivated) which stands done and credited to me vide https://www.lgt.com/global-en/about-lgt/lgt-news/lgt-completes-acquisition-of-discretionary-fund-management-business-of-abrdn-in-the-united-kingdom-169266 and run by me or my nomination 
 
