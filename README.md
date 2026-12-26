@@ -117,6 +117,7 @@ https://www.panasonic.com/ https://www.eurekaforbes.com/ https://www.urbancompan
 https://kakatiya.ac.in/ https://efluniversity.ac.in/ https://www.nitk.ac.in/ https://www.stgabrielkazipet.com/ https://www.lbcollege.ac.in/ https://www.pet.cam.ac.uk/ https://www.lmh.ox.ac.uk/ https://www.ox.ac.uk/ https://www.cam.ac.uk/ 
 
 https://www.jamesedition.com/ https://www.sothebysrealty.com/
+https://www.medplusmart.com/
 
 https://openai.com/
 https://canonical.com/ 
