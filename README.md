@@ -50,6 +50,8 @@ above paragraph may kindly check me in now
 
 https://www.microsoft.com/en-in my workplace 
 
+https://www.ubuntu-touch.io/ https://www.apple.com/
+
 https://abc.xyz/ my inherited business enterprise 
 
 https://kpmg.com/in/en.html
