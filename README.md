@@ -79,7 +79,7 @@ https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ ht
 
 https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://www.accenture.com/ https://www.amazon.in/ https://aai.aero.in/ https://www.apollohospitals.com/ https://www.flipkart.com/ https://www.snapdeal.com/
 
-https://online.kfc.co.in/
+https://online.kfc.co.in/ https://www.bata.com/in/
 
 https://www.timesofisrael.com/
 https://www.aljazeera.com/
