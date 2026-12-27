@@ -123,7 +123,7 @@ https://www.medplusmart.com/
 
 https://openai.com/
 https://canonical.com/ 
-https://ubuntu.com/
+https://ubuntu.com/ https://chatgpt.com/
 https://fedoraproject.org/ https://www.redhat.com/
 https://www.debian.org/
 https://www.gnome.org/
