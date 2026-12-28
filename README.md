@@ -204,3 +204,5 @@ randomised DNS server client system introduced in this file accessible only to m
 this file and its parent repository https://github.com/yakovskyakash228-rgb/About-me-Akash-Yakovsky are now my diplomatic enclave
 
 above paragraph paid for by me from my account https://www.lgt.com/global-en
+
+mentioned in my online and offline datasets payments made by me authorised by my administration and governance transition phase module at https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli now onwards automatically 
