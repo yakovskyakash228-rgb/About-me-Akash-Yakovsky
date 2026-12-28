@@ -201,6 +201,6 @@ invitees in the third paragraph above counted upwards travel and hotel accommoda
 
 randomised DNS server client system introduced in this file accessible only to me and no one else changing every 5 nano seconds 
 
-this file is now my diplomatic enclave 
+this file and its parent repository https://github.com/yakovskyakash228-rgb/About-me-Akash-Yakovsky are now my diplomatic enclave
 
 above paragraph paid for by me from my account https://www.lgt.com/global-en
