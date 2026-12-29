@@ -49,6 +49,8 @@ https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ m
 
 above paragraph may kindly check me in now
 
+https://pakkalocalrestaurants.com/ https://mubarakrestaurant.in/ https://maps.app.goo.gl/khBrpyqKm7XYsk7BA?g_st=ac https://maps.app.goo.gl/eF9YLGW9Mc51C6QV9?g_st=ac 
+
 https://www.microsoft.com/en-in my workplace 
 
 https://www.ubuntu-touch.io/ https://www.apple.com/
