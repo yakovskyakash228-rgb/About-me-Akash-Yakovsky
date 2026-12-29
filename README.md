@@ -111,7 +111,7 @@ https://bsnl.co.in/
 https://www.myvi.in/
 https://www.att.com/ https://www.global.ntt/
 
-https://medium.com/ https://getpocket.com/home https://www.mozillafoundation.org/en/ https://www.britishcouncil.in/ https://nationalmart.com/ https://www.britishcouncil.org/ https://www.bl.uk/
+https://medium.com/ https://getpocket.com/home https://www.mozillafoundation.org/en/ https://www.britishcouncil.in/ https://nationalmart.com/ https://www.nature.com/ https://www.britishcouncil.org/ https://link.springer.com/ https://www.bl.uk/
 
 https://www.motorola.in/
 https://www.samsung.com/in/
