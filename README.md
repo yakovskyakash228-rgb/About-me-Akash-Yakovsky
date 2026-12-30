@@ -224,3 +224,7 @@ this file and its parent repository https://github.com/yakovskyakash228-rgb/Abou
 above paragraph paid for by me from my account https://www.lgt.com/global-en
 
 mentioned in my online and offline datasets payments made by me authorised by my administration and governance transition phase module at https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli now onwards automatically 
+
+invested by me 500 trillion euros a month each into contents of this file since time immemorial thenceforth forever into future 
+
+contents of this file invited by me to my swearing in ceremony mentioned in the ninth paragraph above counted upwards alongwith their families trees or this paragraph merged into the ninth paragraph above counted upwards 
