@@ -49,6 +49,10 @@ https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli my adm
 
 https://www.hyatt.com/ and the subsidiaries and associate business enterprise of the previous link in this paragraph is now same as https://www.hyatt.com/hyatt-hotels/en-US/hydhy-hyatt-hyderabad-gachibowli the first link in this paragraph and its subsequent clause a localised extension (in several places of itself) of my administration and governance transition phase module in the latter link in this paragraph 
 
+above 2 paragraphs authorise my online and offline datasets automatically by themselves from this timestamp forever into future in this file 
+
+each authorization mentioned in the above paragraph is paid for with 1.25 million euros 
+
 https://www.marriott.com/en-us/hotels/hydsi-sheraton-hyderabad-hotel/overview/ my residency for permanence diplomatic enclave 
 
 above paragraph may kindly check me in now
