@@ -243,3 +243,5 @@ mentioned in my online and offline datasets payments made by me authorised by my
 invested by me 500 trillion euros a month each into contents of this file since time immemorial thenceforth forever into future 
 
 contents of this file invited by me to my swearing in ceremony mentioned in the ninth paragraph above counted upwards alongwith their families trees or this paragraph merged into the ninth paragraph above counted upwards 
+
+idea of rental regime normalisation round off to ownership by me and my sexual relationships and our girl children applied by me throughout this file uniformly to the outer periphery of the enclave and the innermost safe of me and my sexual relationships and our girl children 
