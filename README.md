@@ -178,6 +178,8 @@ sh https://x.com/udaykotak my administration and governance honorable sponsor in
 
 https://www.ril.com/about/chairman-managing-director sh https://www.jioinstitute.edu.in/about/shri-mukesh-ambani my administration and governance honorable sponsor in chief 2. kindly pays my administration and governance expenses from his kindness pocket which I pay back to his kindness from my exchequer. my future foray financial policy adviser in chief 2
 
+error or deflection or compromise of transaction information of sponsorship of me mentioned in the above 2 paragraphs datasets transit path deleted from servers and clients and everywhere else 
+
 my convoy may kindly begin moving in this file 
 
 signal flow in this file is now active 
