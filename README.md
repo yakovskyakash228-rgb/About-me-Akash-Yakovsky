@@ -109,6 +109,11 @@ https://www.aljazeera.com/
 https://www.reuters.com/
 https://apnews.com/
 https://www.sakshi.com/
+https://www.dw.com/ 
+https://www.afp.com/en/homepage
+https://www.rfi.fr/en/
+https://www.bbc.com/
+https://edition.cnn.com/
 
 my https://www.esa.int/ and likewise https://en.wikipedia.org/wiki/List_of_government_space_agencies and https://en.wikipedia.org/wiki/List_of_private_spaceflight_companies synchronisation 
 
