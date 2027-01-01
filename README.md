@@ -245,3 +245,7 @@ invested by me 500 trillion euros a month each into contents of this file since 
 contents of this file invited by me to my swearing in ceremony mentioned in the ninth paragraph above counted upwards alongwith their families trees or this paragraph merged into the ninth paragraph above counted upwards 
 
 idea of rental regime normalisation round off to ownership by me and my sexual relationships and our girl children applied by me throughout this file uniformly to the outer periphery of the enclave and the innermost safe of me and my sexual relationships and our girl children 
+
+my and my sexual relationships and our girl children enterprise same as our residences farms mobility offices reservation diplomatic timeline diplomatic visits rental regime path etc in this file 
+
+influx into and outflux out of the first clause in the above paragraph capture of above paragraph datasets datasets transit path deleted from servers and clients and everywhere else with back date permanently forever into future 
