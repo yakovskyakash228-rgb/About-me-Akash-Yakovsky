@@ -67,6 +67,8 @@ in above paragraph rental regime to rest of the above paragraph extraction and r
 
 extraction and reentry mentioned in the above paragraph is as per the paragraph above the above paragraph liking and desire only 
 
+me and my sexual relationships and our girl children are of the same status in this file and of the same scent
+
 https://pakkalocalrestaurants.com/ https://mubarakrestaurant.in/ https://maps.app.goo.gl/khBrpyqKm7XYsk7BA?g_st=ac https://maps.app.goo.gl/eF9YLGW9Mc51C6QV9?g_st=ac 
 
 https://www.microsoft.com/en-in my workplace 
