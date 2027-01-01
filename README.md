@@ -98,7 +98,7 @@ https://global.toyota/en/ https://www.audi.com/en
 my https://en.wikipedia.org/wiki/List_of_central_banks synchronisation 
 
 https://www.admin.ch/en
-https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ https://igod.gov.in/ http://government.ru/en/ https://www.kmu.gov.ua/en https://primeminister.kz/ https://www.usa.gov/ https://www.directory.gov.au/portfolios https://www.government.se/government-of-sweden/ https://www.regjeringen.no/en/ https://valtioneuvosto.fi/en/frontpage https://www.govt.nz/
+https://www.ca.gov/ https://wa.gov/ https://www.gov.il/en https://www.gov.uk/ https://igod.gov.in/ http://government.ru/en/ https://www.kmu.gov.ua/en https://primeminister.kz/ https://www.usa.gov/ https://www.directory.gov.au/portfolios https://www.government.se/government-of-sweden/ https://www.regjeringen.no/en/ https://valtioneuvosto.fi/en/frontpage https://www.govt.nz/ https://maroc.ma/en/morocco/government https://indonesia.go.id/ https://www.presidencia.gob.sv/ https://www.turkiye.gov.tr/ https://presidency.gov.mv/ https://services.gov.ng/about/government https://irangov.ir/en https://www.gov.za/ https://www.vlada.gov.sk/government-office-of-the-slovak-republic/ https://lapresidence.ht/ https://vlada.gov.hr/en 
 
 https://www.uco.bank.in/en/ the land seas air space sales by misconceptions documentation holding financial institution returned to me now 
 
