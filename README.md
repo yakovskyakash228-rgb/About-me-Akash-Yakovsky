@@ -249,3 +249,5 @@ idea of rental regime normalisation round off to ownership by me and my sexual r
 my and my sexual relationships and our girl children enterprise same as our residences farms mobility offices reservation diplomatic timeline diplomatic visits rental regime path etc in this file 
 
 influx into and outflux out of the first clause in the above paragraph capture of above paragraph datasets datasets transit path deleted from servers and clients and everywhere else with back date permanently forever into future 
+
+influx into and outflux out of my and my sexual relationships and our girl children residences farms mobility offices reservation diplomatic timeline diplomatic visits rental regime path etc capture of the previous clause datasets datasets transit path deleted from servers and clients and everywhere else 
