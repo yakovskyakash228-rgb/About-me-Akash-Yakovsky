@@ -106,7 +106,7 @@ https://www.uco.bank.in/en/ the land seas air space sales by misconceptions docu
 
 https://www.muthootfinance.com/ the people who called my predecessor back from Sirius with absolutism of power given to him and inherited by me documentation holding financial institution submitted to me 
 
-https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://www.accenture.com/ https://www.amazon.in/ https://aai.aero.in/ https://www.apollohospitals.com/ https://www.flipkart.com/ https://www.snapdeal.com/
+https://www.salarpuriagroup.com/ https://www.krahejacorp.com/ https://www.accenture.com/ https://www.amazon.in/ https://aai.aero.in/ https://www.apollohospitals.com/ https://www.flipkart.com/ https://www.snapdeal.com/ https://www.marutisuzuki.com/ https://www.adobe.com
 
 https://online.kfc.co.in/ https://www.bata.com/in/
 
